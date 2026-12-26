@@ -4,12 +4,10 @@ Based on the `tarkov-fika-4-1` template in CubeCoders/AMPTemplates.
 
 ## Install
 
-1. Create a public GitHub repository and upload every file here to its top level (no folders).
-2. In `manifest.json`, replace `YOUR-GITHUB-NAME/YOUR-REPO` with your own.
-3. In AMP's main panel, open Configuration > Instance Deployment > Configuration Repositories. Add `YOUR-GITHUB-NAME/YOUR-REPO:main`, then press Fetch Latest.
-4. Create a new instance from "Tarkov (Fika Mod) 5.0.0+". Do not reuse an SPT 4.x instance.
-5. Open the instance and press Update. It installs everything, then starts and stops the server once to create the config files.
-6. Press Start.
+1. In AMP's main panel, open Configuration > Instance Deployment > Configuration Repositories. Add `Yamagatchi/amp-tarkov-fika-5-0:main`, then press Fetch Latest.
+2. Create a new instance from "Tarkov (Fika Mod) 5.0.0+". Do not reuse an SPT 4.x instance.
+3. Open the instance and press Update. It installs everything, then starts and stops the server once to create the config files.
+4. Press Start.
 
 ## Connect
 
